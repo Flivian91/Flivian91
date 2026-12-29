@@ -63,6 +63,5 @@ I'm a **Full-Stack Developer** based in Meru, Kenya, focused on building respons
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://vercel.app" alt="Top Languages" />
   <img src="https://herokuapp.com" alt="GitHub Streak" />
 </p>
