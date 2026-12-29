@@ -4,9 +4,9 @@ I'm a **Full-Stack Developer** based in Meru, Kenya, focused on building respons
 
 - 🔭 Currently building at **[ModiLogx Solutions](https://flivian.site)**
 - 🌱 Currently learning **Mobile App Development with React Native**
-- 👨‍💻 Explore my projects on **[GitHub](https://github.com/Flivian91?tab=repositories)**
+- 👨‍💻 Explore my projects on **[GitHub](https://github.com)**
 - 📝 Read my tech articles on **[my blog](https://flivian.site)**
-- 📄 View my portfolio & experience at **[flivianme.netlify.app](https://flivianme.netlify.app/)**
+- 📄 View my portfolio & experience at **[flivianme.netlify.app](https://netlify.app)**
 - 💬 Ask me about **JavaScript, Python, and Web Development**
 
 ---
@@ -14,13 +14,13 @@ I'm a **Full-Stack Developer** based in Meru, Kenya, focused on building respons
 ### 🌐 Connect with Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/dot-flivo-7202b52b4" target="_blank"><img src="https://shields.io" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com" target="_blank"><img src="https://shields.io" alt="LinkedIn" /></a>
   <a href="https://twitter.com" target="_blank"><img src="https://shields.io" alt="X (Twitter)" /></a>
-  <a href="https://dev.to/devflivian" target="_blank"><img src="https://shields.io" alt="DEV Community" /></a>
-  <a href="https://medium.com/@d_flivo" target="_blank"><img src="https://shields.io" alt="Medium" /></a>
-  <a href="https://codepen.io/dot-flivo" target="_blank"><img src="https://shields.io" alt="CodePen" /></a>
-  <a href="https://dribbble.com/devflivian" target="_blank"><img src="https://shields.io" alt="Dribbble" /></a>
-  <a href="https://fb.com/flivoo.rigs.71" target="_blank"><img src="https://shields.io" alt="Facebook" /></a>
+  <a href="https://dev.to" target="_blank"><img src="https://shields.io" alt="DEV Community" /></a>
+  <a href="https://medium.com" target="_blank"><img src="https://shields.io" alt="Medium" /></a>
+  <a href="https://codepen.io" target="_blank"><img src="https://shields.io" alt="CodePen" /></a>
+  <a href="https://dribbble.com" target="_blank"><img src="https://shields.io" alt="Dribbble" /></a>
+  <a href="https://fb.com" target="_blank"><img src="https://shields.io" alt="Facebook" /></a>
 </p>
 
 ---
@@ -66,4 +66,3 @@ I'm a **Full-Stack Developer** based in Meru, Kenya, focused on building respons
   <img src="https://vercel.app" alt="Top Languages" />
   <img src="https://herokuapp.com" alt="GitHub Streak" />
 </p>
-
