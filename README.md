@@ -1,67 +1,24 @@
-# Hi there, I'm Flivian Mwirigi 👋
+# 💫 About Me:
+Hi there, I'm Flivian Mwirigi 👋<br><br>I'm a Fullstack Developer based in Kenya, building web applications, backend systems, and developer tools. Right now, I'm working on ModiLogx Solutions while sharpening my Python backend engineering and software testing skills.<br>• 🔭 I’m currently working on ModiLogx Solutions and building clean Python CLI tools and backend management systems<br>• 👯 I’m looking to collaborate on open-source Python tools, full-stack web apps, and practical developer utilities<br>• 🤝 I’m looking for help with backend security best practices, system architecture, and automated testing workflows<br>• 🌱 I’m currently learning React Native for mobile app development, Distributed Systems, and Python software testing (unittest)<br>• 💬 Ask me about JavaScript, React, Node.js, Python, REST APIs, or building projects from scratch<br>• ⚡ Fun fact I enjoy debugging tricky backend logic just as much as playing a good game of chess<br><br>🌐 Connect With Me<br><br>• Portfolio: flivianme.netlify.app<br>• Website: flivian.site<br>• GitHub: @Flivian91
 
-I'm a **Full-Stack Developer** based in Meru, Kenya, focused on building responsive web applications, intuitive user interfaces, and accessible digital experiences.
 
-- 🔭 Currently building at **[ModiLogx Solutions](https://flivian.site)**
-- 🌱 Currently learning **Mobile App Development with React Native**
-- 👨‍💻 Explore my projects on **[GitHub](https://github.com)**
-- 📝 Read my tech articles on **[my blog](https://flivian.site)**
-- 📄 View my portfolio & experience at **[flivianme.netlify.app](https://netlify.app)**
-- 💬 Ask me about **JavaScript, Python, and Web Development**
+## 🌐 Socials:
+[![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Flivian Mwirigi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dflivo@gmail.com) 
 
----
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=flivian91&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=flivian91&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=flivian91&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-### 🌐 Connect with Me
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=flivian91&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-<p align="left">
-  <a href="https://linkedin.com" target="_blank"><img src="https://shields.io" alt="LinkedIn" /></a>
-  <a href="https://twitter.com" target="_blank"><img src="https://shields.io" alt="X (Twitter)" /></a>
-  <a href="https://dev.to" target="_blank"><img src="https://shields.io" alt="DEV Community" /></a>
-  <a href="https://medium.com" target="_blank"><img src="https://shields.io" alt="Medium" /></a>
-  <a href="https://codepen.io" target="_blank"><img src="https://shields.io" alt="CodePen" /></a>
-  <a href="https://dribbble.com" target="_blank"><img src="https://shields.io" alt="Dribbble" /></a>
-  <a href="https://fb.com" target="_blank"><img src="https://shields.io" alt="Facebook" /></a>
-</p>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
+[![](https://komarev.com/ghpvc/?username=flivian91&icon=0&color=0)](https://visitcount.itsvg.in)
 
-### 🛠️ Languages & Tools
-
-**Frontend**
-<p align="left">
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-  <img src="https://shields.io" alt="Sass" />
-  <img src="https://shields.io" alt="Tailwind CSS" />
-  <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="React" />
-  <img src="https://shields.io" alt="React Native" />
-</p>
-
-**Backend & Databases**
-<p align="left">
-  <img src="https://shields.io" alt="Node.js" />
-  <img src="https://shields.io" alt="Express.js" />
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="C" />
-  <img src="https://shields.io" alt="MongoDB" />
-  <img src="https://shields.io" alt="MySQL" />
-</p>
-
-**Data Science, AI & Tools**
-<p align="left">
-  <img src="https://shields.io" alt="Pandas" />
-  <img src="https://shields.io" alt="scikit-learn" />
-  <img src="https://shields.io" alt="TensorFlow" />
-  <img src="https://shields.io" alt="OpenCV" />
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="Figma" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://herokuapp.com" alt="GitHub Streak" />
-</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
